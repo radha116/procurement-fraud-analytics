@@ -1,0 +1,8 @@
+vendor_id,scheme
+V1115,S1_invoice_splitting
+V1021,S1_invoice_splitting
+V1087,S1_invoice_splitting
+V1997,S2_shell_vendor
+V1094,S3_duplicate_payments
+V1998,S4_round_number_billing
+V1999,S5_dormant_vendor_spike

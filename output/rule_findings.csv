@@ -1,0 +1,50 @@
+vendor_id,evidence_count,total_amount,rule,detail
+V1021,7,169594.28,R1_threshold_splitting,
+V1087,11,264126.86,R1_threshold_splitting,
+V1115,9,218662.72,R1_threshold_splitting,
+V1003,1,0.0,R2_vendor_employee_address_match,matches E202 (0.93)
+V1005,1,0.0,R2_vendor_employee_address_match,matches E225 (0.93)
+V1009,1,0.0,R2_vendor_employee_address_match,matches E255 (0.97)
+V1016,1,0.0,R2_vendor_employee_address_match,matches E200 (0.92)
+V1018,1,0.0,R2_vendor_employee_address_match,matches E235 (0.94)
+V1030,1,0.0,R2_vendor_employee_address_match,matches E222 (0.92)
+V1033,1,0.0,R2_vendor_employee_address_match,matches E241 (0.93)
+V1034,1,0.0,R2_vendor_employee_address_match,matches E224 (0.94)
+V1034,1,0.0,R2_vendor_employee_address_match,matches E257 (0.94)
+V1036,1,0.0,R2_vendor_employee_address_match,matches E247 (0.96)
+V1037,1,0.0,R2_vendor_employee_address_match,matches E255 (0.97)
+V1041,1,0.0,R2_vendor_employee_address_match,matches E201 (0.93)
+V1041,1,0.0,R2_vendor_employee_address_match,matches E228 (0.93)
+V1042,1,0.0,R2_vendor_employee_address_match,matches E203 (0.94)
+V1049,1,0.0,R2_vendor_employee_address_match,matches E241 (0.93)
+V1053,1,0.0,R2_vendor_employee_address_match,matches E226 (0.92)
+V1054,1,0.0,R2_vendor_employee_address_match,matches E215 (0.94)
+V1058,1,0.0,R2_vendor_employee_address_match,matches E229 (0.94)
+V1071,1,0.0,R2_vendor_employee_address_match,matches E245 (0.93)
+V1071,1,0.0,R2_vendor_employee_address_match,matches E247 (0.93)
+V1075,1,0.0,R2_vendor_employee_address_match,matches E201 (0.93)
+V1075,1,0.0,R2_vendor_employee_address_match,matches E238 (0.93)
+V1079,1,0.0,R2_vendor_employee_address_match,matches E212 (0.93)
+V1082,1,0.0,R2_vendor_employee_address_match,matches E204 (0.94)
+V1082,1,0.0,R2_vendor_employee_address_match,matches E229 (0.94)
+V1083,1,0.0,R2_vendor_employee_address_match,matches E206 (0.92)
+V1086,1,0.0,R2_vendor_employee_address_match,matches E221 (0.93)
+V1086,1,0.0,R2_vendor_employee_address_match,matches E233 (0.93)
+V1087,1,0.0,R2_vendor_employee_address_match,matches E259 (0.93)
+V1088,1,0.0,R2_vendor_employee_address_match,matches E251 (0.93)
+V1093,1,0.0,R2_vendor_employee_address_match,matches E248 (0.95)
+V1095,1,0.0,R2_vendor_employee_address_match,matches E207 (0.92)
+V1095,1,0.0,R2_vendor_employee_address_match,matches E253 (0.92)
+V1106,1,0.0,R2_vendor_employee_address_match,matches E244 (0.93)
+V1109,1,0.0,R2_vendor_employee_address_match,matches E206 (0.96)
+V1109,1,0.0,R2_vendor_employee_address_match,matches E207 (0.94)
+V1109,1,0.0,R2_vendor_employee_address_match,matches E239 (0.94)
+V1119,1,0.0,R2_vendor_employee_address_match,matches E257 (0.94)
+V1997,1,0.0,R2_vendor_employee_address_match,matches E231 (1.00)
+V1094,4,56000.08,R3_duplicate_payments,
+V1998,1,7500.0,R3_duplicate_payments,
+V1998,30,224500.0,R4_round_number_billing,
+V1059,1,25976.78,R5_dormant_vendor_spike,
+V1086,1,26182.71,R5_dormant_vendor_spike,
+V1095,18,702522.27,R5_dormant_vendor_spike,
+V1999,6,397647.51,R5_dormant_vendor_spike,
